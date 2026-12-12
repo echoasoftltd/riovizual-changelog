@@ -13,7 +13,7 @@
       "date": "2026-12-12",
       "version": "3.1.0",
       "type": "free",
-      "content": "<span>New</span>\n<ul>\n  <li>Data Table block: rows from a CSV or JSON file with search, sorting, pagination and CSV or JSON export</li>\n  <li>Ready-made Data Table templates: KPI Dashboard, Leaderboard, Pricing comparison, Contact list, Inventory and Sales report</li>\n  <li>Post Table and Product Table blocks, available with RioVizual Pro 2.1.0</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Ready for WordPress 7.2</li>\n  <li>Faster pages for Data Tables that load files from other websites</li>\n  <li>Security hardening for Data Table sources and block CSS</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>A duplicated Data Table no longer shares styles with the original</li>\n  <li>Selecting a block no longer adds extra undo steps</li>\n  <li>RioVizual now loads when network-activated on multisite</li>\n</ul>"
+      "content": "<span>New</span>\n<ul>\n  <li>Data Table block: rows from a CSV or JSON file with search, sorting, pagination and CSV or JSON export</li>\n  <li>Ready-made Data Table templates: KPI Dashboard, Leaderboard, Pricing comparison, Contact list, Inventory and Sales report</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Ready for WordPress 7.2</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>RioVizual now loads when network-activated on multisite</li>\n</ul>"
     }
   ]
 }
