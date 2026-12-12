@@ -13,7 +13,7 @@
       "date": "2026-12-12",
       "version": "3.1.0",
       "type": "free",
-      "content": "<span>New</span>\n<ul>\n  <li>Data Table block: rows from a CSV or JSON file with search, sorting, pagination and CSV or JSON export</li>\n  <li>Ready-made Data Table templates: KPI Dashboard, Leaderboard, Pricing comparison, Contact list, Inventory and Sales report</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Ready for WordPress 7.2</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>RioVizual now loads when network-activated on multisite</li>\n</ul>"
+      "content": "<span>New</span>\n<ul>\n  <li>Data Table block: rows from a CSV or JSON file with search, sorting, pagination and CSV or JSON export</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Ready for WordPress 7.2</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>RioVizual now loads when network-activated on multisite</li>\n</ul>"
     }
   ]
 }
