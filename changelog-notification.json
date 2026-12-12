@@ -7,7 +7,7 @@
       "date": "2026-12-13",
       "version": "2.1.0",
       "type": "pro",
-      "content": "<span>New</span>\n<ul>\n  <li>Post Table and Product Table blocks</li>\n  <li>Excel, Google Sheets and GitHub sources for the Data Table block</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Product Table loads with far fewer database queries</li>\n  <li>Product search and sorting by price, SKU, popularity, rating and stock</li>\n  <li>Updated spreadsheet library with its latest security fixes</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>Category and Tags filters now work for visitors</li>\n  <li>Products that can't be bought show Read more instead of Add to cart</li>\n</ul>"
+      "content": "<span>New</span>\n<ul>\n  <li>Post Table and Product Table blocks</li>\n  <li>Excel, Google Sheets and GitHub sources for the Data Table block</li>\n</ul>"
     },
     {
       "date": "2026-12-12",
