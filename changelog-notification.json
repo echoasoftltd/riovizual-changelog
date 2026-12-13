@@ -7,7 +7,7 @@
       "date": "2026-12-13",
       "version": "2.1.0",
       "type": "pro",
-      "content": "<span>New</span>\n<ul>\n  <li>Post Table and Product Table blocks</li>\n  <li>Excel, Google Sheets and GitHub sources for the Data Table block</li>\n</ul>"
+      "content": "<span>New</span>\n<ul>\n  <li>Post Table block</li>\n  <li>Product Table block</li>\n  <li>Data Table block Pro features: Excel, Google Sheets and GitHub data sources, visitor filters, row grouping, formula columns and footer totals, cell transforms (buttons, star ratings, progress bars), Load More and infinite scroll, Excel export and print</li>\n</ul>"
     },
     {
       "date": "2026-12-12",
