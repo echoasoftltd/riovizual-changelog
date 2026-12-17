@@ -1,19 +1,31 @@
 {
-  "start": "2026-12-12T00:00:00Z",
-  "end": "2027-03-31T23:59:59Z",
-  "changelogURL": "https://riovizual.com/changelog/",
-  "content": [
-    {
-      "date": "2026-12-13",
-      "version": "2.1.0",
-      "type": "pro",
-      "content": "<span>New</span>\n<ul>\n  <li>Post Table block</li>\n  <li>Product Table block</li>\n  <li>Data Table block Pro features: Excel, Google Sheets and GitHub data sources, visitor filters, row grouping, formula columns and footer totals, cell transforms (buttons, star ratings, progress bars), Load More and infinite scroll, Excel export and print</li>\n</ul>"
-    },
-    {
-      "date": "2026-12-12",
-      "version": "3.1.0",
-      "type": "free",
-      "content": "<span>New</span>\n<ul>\n  <li>Data Table block: rows from a CSV or JSON file with search, sorting, pagination and CSV or JSON export</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Ready for WordPress 7.2</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>RioVizual now loads when network-activated on multisite</li>\n</ul>"
-    }
-  ]
+ "start": "2026-12-12T00:00:00Z",
+ "end": "2027-03-31T23:59:59Z",
+ "changelogURL": "https://riovizual.com/changelog/",
+ "content": [
+  {
+   "date": "2026-12-17",
+   "version": "3.1.1",
+   "type": "free",
+   "content": "<span>New</span>\n<ul>\n  <li>Table Builder: paste cells from Excel, Google Sheets or Docs into any cell, and the table grows to fit</li>\n  <li>Phone preview for Table Builder, Pros &amp; Cons, Pricing Table and Data Table, with the mobile settings beside it</li>\n  <li>Pros &amp; Cons: paste a list to make one item per line, and an Equal Height Boxes option</li>\n  <li>Convert a WordPress Table block to RioVizual and keep its content</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Security fixes for Data Table sources and custom CSS</li>\n  <li>Row and column menus open with one click</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>Data, Post and Product Tables showing \"could not be loaded\" on cached pages</li>\n</ul>"
+  },
+  {
+   "date": "2026-12-17",
+   "version": "2.1.1",
+   "type": "pro",
+   "content": "<span>New</span>\n<ul>\n  <li>Phone preview for Post Table and Product Table</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Security fix for Post Table and Product Table editor previews</li>\n</ul>"
+  },
+  {
+   "date": "2026-12-13",
+   "version": "2.1.0",
+   "type": "pro",
+   "content": "<span>New</span>\n<ul>\n  <li>Post Table block</li>\n  <li>Product Table block</li>\n  <li>Data Table block Pro features: Excel, Google Sheets and GitHub data sources, visitor filters, row grouping, formula columns and footer totals, cell transforms (buttons, star ratings, progress bars), Load More and infinite scroll, Excel export and print</li>\n</ul>"
+  },
+  {
+   "date": "2026-12-12",
+   "version": "3.1.0",
+   "type": "free",
+   "content": "<span>New</span>\n<ul>\n  <li>Data Table block: rows from a CSV or JSON file with search, sorting, pagination and CSV or JSON export</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Ready for WordPress 7.2</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>RioVizual now loads when network-activated on multisite</li>\n</ul>"
+  }
+ ]
 }
