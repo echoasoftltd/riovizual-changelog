@@ -10,12 +10,6 @@
    "content": "<span>New</span>\n<ul>\n  <li>Table Builder: paste cells from Excel, Google Sheets or Docs into any cell, and the table grows to fit</li>\n  <li>Phone preview for Table Builder, Pros &amp; Cons, Pricing Table and Data Table, with the mobile settings beside it</li>\n  <li>Pros &amp; Cons: paste a list to make one item per line, and an Equal Height Boxes option</li>\n  <li>Convert a WordPress Table block to RioVizual and keep its content</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Security fixes for Data Table sources and custom CSS</li>\n  <li>Row and column menus open with one click</li>\n</ul>\n<span>Fixed</span>\n<ul>\n  <li>Data, Post and Product Tables showing \"could not be loaded\" on cached pages</li>\n</ul>"
   },
   {
-   "date": "2026-12-17",
-   "version": "2.1.1",
-   "type": "pro",
-   "content": "<span>New</span>\n<ul>\n  <li>Phone preview for Post Table and Product Table</li>\n</ul>\n<span>Improved</span>\n<ul>\n  <li>Security fix for Post Table and Product Table editor previews</li>\n</ul>"
-  },
-  {
    "date": "2026-12-13",
    "version": "2.1.0",
    "type": "pro",
